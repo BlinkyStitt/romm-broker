@@ -1,5 +1,35 @@
 # Changelog
 
+## [0.18.0](https://github.com/romm-streaming/romm-broker/compare/v0.17.0...v0.18.0) (2026-12-08)
+
+
+### Features
+
+* **room:** show a switching-game overlay during in-session game swaps ([fe6b2be](https://github.com/romm-streaming/romm-broker/commit/fe6b2be537017d7050061fda6b306d64a2580552))
+* **xbased:** add xbased launcher for original Xbox ([c9508eb](https://github.com/romm-streaming/romm-broker/commit/c9508ebf2fb90ad275446e53228315cb6a77ecfb))
+* **xbased:** add xbased launcher for original Xbox ([5a10dea](https://github.com/romm-streaming/romm-broker/commit/5a10dea3f4adb7e7e1d2e5298072402e66806a30))
+* **xbased:** re-sign xemu saves on the first restore ([b536322](https://github.com/romm-streaming/romm-broker/commit/b536322c908b4dfad2af7a0b733767fdb03fce4b))
+* **xbased:** re-sign xemu saves on the first restore ([6071f54](https://github.com/romm-streaming/romm-broker/commit/6071f54299b288b4538f8574288150f1061446c9))
+
+
+### Bug Fixes
+
+* **emulators:** align launch env, Xwayland pins, desktop teardown and docs with selkies 2.3.0 ([22d4b3e](https://github.com/romm-streaming/romm-broker/commit/22d4b3ec625f13df1bdf7ce31e153fdd193b1a3f))
+* **emulators:** align launch env, Xwayland pins, desktop teardown docs update ([d2ba9c6](https://github.com/romm-streaming/romm-broker/commit/d2ba9c68eadd3514f5ea554e52c8ea40d7f15154))
+* **flycast:** close the window with WM_DELETE_WINDOW instead of Alt+F4 ([19dc12c](https://github.com/romm-streaming/romm-broker/commit/19dc12cdb81e83df4881ecdf98df5bcb7b98fae8))
+* **flycast:** close the window with WM_DELETE_WINDOW instead of Alt+F4 ([866ca2e](https://github.com/romm-streaming/romm-broker/commit/866ca2e09d755657ec1c8a1a219521fb8730e547))
+* **lichii:** also show the manual delete command in the import-pending message ([80069c5](https://github.com/romm-streaming/romm-broker/commit/80069c5e3e5edf4adea7745ceae16529a403e931))
+* **lichii:** spell out the recovery steps in the import-pending message ([2e25e4b](https://github.com/romm-streaming/romm-broker/commit/2e25e4b1677950f68d61b16dde9caf6dc2509eab))
+* **lichii:** spell out the recovery steps in the import-pending message ([ac57858](https://github.com/romm-streaming/romm-broker/commit/ac57858fb1da2ff56b9adc588f472eaf1d6039cc))
+* **room:** narrow the seat token probe and add a timeout ([98368aa](https://github.com/romm-streaming/romm-broker/commit/98368aaad31bed14cef8a9d287affd17b7154ef6))
+* **room:** stop reconnecting when the seat token is rejected ([2d6d41a](https://github.com/romm-streaming/romm-broker/commit/2d6d41aaeb470791a111643b117553d9b35c4dd9))
+* **room:** stop reconnecting when the seat token is rejected ([384528c](https://github.com/romm-streaming/romm-broker/commit/384528c0d718eba78b8955b1557f877297d8b228))
+
+
+### Documentation
+
+* **xbased:** document the xemu save re-sign ([d4ab437](https://github.com/romm-streaming/romm-broker/commit/d4ab437bec860dc3b0f9a411be8746282eef49c1))
+
 ## [0.17.0](https://github.com/romm-streaming/romm-broker/compare/v0.16.1...v0.17.0) (2026-12-06)
 
 
