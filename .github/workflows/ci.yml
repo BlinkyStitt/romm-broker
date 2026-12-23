@@ -34,7 +34,7 @@ jobs:
         run: python -c "from webstation_broker.app import create_app; create_app()"
 
       - name: Test
-        run: pytest -q
+        run: pytest -x -q
 
       # Room-frontend helpers that can run without a browser. Node's own test
       # runner, so no npm install; the runner image ships Node.
